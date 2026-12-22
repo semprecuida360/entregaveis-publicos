@@ -21,4 +21,4 @@ Repositório oficial de hospedagem pública via **GitHub Pages** (`https://sempr
 
 Todo material publicado neste repositório segue:
 - `recursos/brand/brandbook.md` e `recursos/brand/design-system.md` (base `#F8FAF9`, texto `#1E293B`, destaque `#0F5E6D`, fontes `Nunito` e `Nunito Sans`, mínimo `16px`, contraste AA/AAA).
-- `conteudos/perfil-da-marca.md` (estágio atual de **pré-lançamento / pesquisa e lista de espera** em `https://semprecuida360.com.br/`).
+- `conteudos/perfil-da-marca.md` (estágio atual de **pré-lançamento / pesquisa e lista de espera** em `https://semprecuida360.lovable.app/`; o endereço `https://semprecuida360.com.br/` é reservado ao aplicativo).
