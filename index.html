@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sempre Cuida 360 — Saúde, Bem-Estar e Autonomia 60+</title>
+  <meta name="description" content="Portal oficial de guias gratuitos e entregáveis públicos do Sempre Cuida 360 para autonomia 60+, organização de medicamentos e acompanhamento familiar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #F8FAF9;
+      --bg-surface: #FFFFFF;
+      --bg-soft: #EDF4F3;
+      --text-primary: #1E293B;
+      --text-support: #5C5C5C;
+      --brand-teal: #0F5E6D;
+      --brand-green: #2F8D1C;
+      --brand-blue: #0031CC;
+      --brand-orange: #F99201;
+      --brand-sky: #38BDF8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      font-family: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+      font-size: 18px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+
+    .hero {
+      background-color: var(--bg-surface);
+      border: 2px solid #DCE7E5;
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 6px 24px rgba(15, 94, 109, 0.06);
+    }
+
+    .signature-badge {
+      display: inline-block;
+      background-color: var(--bg-soft);
+      color: var(--brand-teal);
+      border: 1px solid #C5DCD8;
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-family: 'Nunito Sans', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Nunito', system-ui, sans-serif;
+      color: var(--text-primary);
+      margin-top: 0;
+    }
+
+    h1 {
+      font-weight: 900;
+      font-size: clamp(32px, 5vw, 44px);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      color: var(--brand-teal);
+      margin-bottom: 14px;
+    }
+
+    .lead {
+      font-size: 20px;
+      line-height: 1.6;
+      color: var(--text-primary);
+      margin: 0 0 28px;
+      max-width: 720px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-family: 'Nunito Sans', sans-serif;
+      font-weight: 800;
+      font-size: 17px;
+      text-decoration: none;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid var(--brand-blue);
+      outline-offset: 3px;
+    }
+
+    .btn:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background-color: var(--brand-teal);
+      color: #FFFFFF;
+    }
+
+    .btn-accent {
+      background-color: var(--brand-orange);
+      color: var(--text-primary);
+    }
+
+    .section-title {
+      font-weight: 800;
+      font-size: 26px;
+      line-height: 1.25;
+      margin: 40px 0 18px;
+      color: var(--text-primary);
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background-color: var(--bg-surface);
+      border: 1.5px solid #DCE7E5;
+      border-top: 5px solid var(--brand-teal);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .card.card-green {
+      border-top-color: var(--brand-green);
+    }
+
+    .card.card-orange {
+      border-top-color: var(--brand-orange);
+    }
+
+    .card h3 {
+      font-weight: 800;
+      font-size: 21px;
+      line-height: 1.25;
+      margin-bottom: 10px;
+      color: var(--brand-teal);
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 17px;
+      color: var(--text-primary);
+    }
+
+    .prelaunch-box {
+      margin-top: 36px;
+      background-color: var(--bg-soft);
+      border: 2px solid var(--brand-sky);
+      border-radius: 18px;
+      padding: 28px;
+    }
+
+    .prelaunch-box h2 {
+      font-weight: 800;
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .prelaunch-box p {
+      margin: 0 0 20px;
+      font-size: 18px;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #DCE7E5;
+      font-size: 16px;
+      color: var(--text-support);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero" aria-labelledby="titulo-principal">
+      <span class="signature-badge">SAÚDE • BEM-ESTAR • AUTONOMIA 60+</span>
+      <h1 id="titulo-principal">Sempre Cuida 360</h1>
+      <p class="lead">
+        Portal oficial de guias práticos e materiais públicos do Sempre Cuida 360 — pensados para apoiar a rotina de saúde com clareza, autonomia e tranquilidade para quem tem 60+ e para toda a família.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://semprecuida360.com.br/" target="_blank" rel="noopener noreferrer">
+          Participar da Pesquisa e Lista de Espera
+        </a>
+        <a class="btn btn-accent" href="https://www.instagram.com/semprecuida360/" target="_blank" rel="noopener noreferrer">
+          Acompanhar @semprecuida360
+        </a>
+      </div>
+    </section>
+
+    <h2 class="section-title">Os três pilares do Sempre Cuida 360</h2>
+    <section class="pillars" aria-label="Pilares do produto">
+      <article class="card">
+        <h3>1. Medicamentos organizados</h3>
+        <p>Lembretes claros na hora certa e confirmação simples com um toque, para manter sua rotina em dia sem complicação.</p>
+      </article>
+      <article class="card card-green">
+        <h3>2. Família por perto</h3>
+        <p>Acompanhamento autorizado para filhos e cuidadores terem tranquilidade à distância, respeitando sempre a sua autonomia.</p>
+      </article>
+      <article class="card card-orange">
+        <h3>3. IA com acolhimento humano</h3>
+        <p>Tecnologia simples e respeitosa a serviço das pessoas, feita para apoiar o dia a dia sem substituir o cuidado humano.</p>
+      </article>
+    </section>
+
+    <section class="prelaunch-box" aria-labelledby="titulo-prelancamento">
+      <h2 id="titulo-prelancamento">Aplicativo em pré-lançamento</h2>
+      <p>
+        Estamos na etapa de pesquisa e formação da lista de espera para conhecer o Sempre Cuida 360 em primeira mão no lançamento. Sua experiência ajuda a construir um ecossistema cada vez mais direto e acessível.
+      </p>
+      <a class="btn btn-primary" href="https://semprecuida360.com.br/" target="_blank" rel="noopener noreferrer">
+        Acessar Página Oficial e Pesquisa
+      </a>
+    </section>
+
+    <footer>
+      <strong>Sempre Cuida 360</strong> (`@semprecuida360`) · Saúde, Bem-Estar e Autonomia 60+ · Fundador João Costa
+    </footer>
+  </main>
+</body>
+</html>
