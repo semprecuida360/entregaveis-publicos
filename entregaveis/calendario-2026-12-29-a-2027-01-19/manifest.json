@@ -1,0 +1,836 @@
+{
+  "brand": {
+    "name": "Sempre Cuida 360",
+    "handle": "@semprecuida360",
+    "metricool_brand_id": 9015873,
+    "timezone": "America/Sao_Paulo"
+  },
+  "repo": {
+    "owner": "semprecuida360",
+    "name": "entregaveis-publicos",
+    "pages_base": "https://semprecuida360.github.io/entregaveis-publicos"
+  },
+  "cycle": {
+    "id": "calendario-2026-12-29-a-2027-01-19",
+    "period": "2026-12-29 a 2027-01-19 (Semanas 2-4) + pré-ciclo preservado",
+    "stage": "Pré-lançamento / Pesquisa (< 3 min) e Lista de Espera",
+    "official_link": "https://semprecuida360.lovable.app/",
+    "whatsapp_group": "https://chat.whatsapp.com/BiQFeKV1kWnJEL3dp82QON",
+    "pinterest_board_id": "270427221314507328"
+  },
+  "governance": {
+    "instagram_rule": "Instagram (@semprecuida360) EXCLUSIVO do agente do Criativo/Meta direto. NUNCA agendar/publicar Instagram no Metricool.",
+    "metricool_rule": "Demais redes (Facebook, Pinterest, TikTok, YouTube, Google Business Profile) programadas no Metricool, respeitando limite do plano Free.",
+    "approval_rule": "Nenhum agendamento/publicação sem aprovação humana explícita de João Costa.",
+    "anti_duplicacao_30d": true,
+    "no_placeholders_slot_20": true
+  },
+  "slots": [
+    {
+      "slot": "pre-0.1",
+      "date": "2026-12-24",
+      "time": "09:30",
+      "tz": "America/Sao_Paulo",
+      "channels": [
+        "GBP"
+      ],
+      "metricool": {
+        "id": 482216040,
+        "status": "scheduled",
+        "networks": [
+          "gmb"
+        ]
+      },
+      "instagram": "none",
+      "status": "preservado",
+      "title": "Recado de fim de ano + convite para pesquisa (< 3 min)",
+      "assets": [],
+      "notes": "Preservar. Sem duplicação GBP."
+    },
+    {
+      "slot": "pre-0.2",
+      "date": "2026-12-26",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels": [
+        "FACEBOOK",
+        "PINTEREST"
+      ],
+      "metricool": {
+        "id": 482304951,
+        "status": "scheduled",
+        "networks": [
+          "facebook",
+          "pinterest"
+        ]
+      },
+      "instagram": "none",
+      "status": "preservado",
+      "title": "Cuidar não é controlar: é dar paz para os dois lados (post-2.1)",
+      "assets": [
+        {
+          "kind": "image",
+          "file": "meta-media/post-2.1-cuidar-nao-e-controlar.png",
+          "url": "https://semprecuida360.github.io/entregaveis-publicos/meta-media/post-2.1-cuidar-nao-e-controlar.png",
+          "exists_in_repo": true
+        }
+      ],
+      "notes": "Preservar. Sem duplicação FB/PIN."
+    },
+    {
+      "slot": "pre-0.3",
+      "date": "2026-12-27",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels": [
+        "FACEBOOK"
+      ],
+      "metricool": {
+        "id": 482304986,
+        "status": "scheduled",
+        "networks": [
+          "facebook"
+        ]
+      },
+      "instagram": "published_2026-12-20",
+      "status": "preservado",
+      "title": "4 anotações para levar na próxima consulta (Slot 5, 6 imgs)",
+      "assets": [],
+      "notes": "Preservar. Publicado no IG em 20/12 (DhLe-3Ym-HQ). Cross-post permitido."
+    },
+    {
+      "slot": "06",
+      "date": "2026-12-29",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "FACEBOOK",
+        "PINTEREST"
+      ],
+      "channels_criativo_instagram": [
+        "IG_POST"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "facebook",
+          "pinterest"
+        ]
+      },
+      "instagram": "criativo_exclusive",
+      "status": "pronto_no_estudio_aguardando_aprovacao",
+      "title": "Quem um dia cuidou do seu horário (POST-03)",
+      "pilar": "Autonomia 60+ & Reciprocidade",
+      "formato": "Post estático 1080x1350 tipografico_puro",
+      "ia": "NAO",
+      "anti_duplicacao_30d": "OK IG/FB/PIN",
+      "assets": [
+        {
+          "kind": "image",
+          "role": "post",
+          "expected_filename": "SC360-2026-12-13-POST-03.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-06/SC360-2026-12-13-POST-03.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-06\\SC360-2026-12-13-POST-03.png",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "IG via Criativo/Meta direto. FB+PIN via Metricool."
+    },
+    {
+      "slot": "07",
+      "date": "2026-12-29",
+      "time": "16:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "YOUTUBE_SHORT",
+        "TIKTOK",
+        "FACEBOOK_REEL"
+      ],
+      "channels_criativo_instagram": [],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "youtube",
+          "tiktok",
+          "facebook"
+        ]
+      },
+      "instagram": "BLOQUEADO_30D_duplicado_DhLeAqkCq6_2026-12-20",
+      "status": "pronto_v4_aguardando_aprovacao",
+      "title": "Acompanhar os pais sem ligar 3x por dia (Vídeo 03)",
+      "pilar": "Família por perto (2)",
+      "formato": "Vídeo curto 9:16 37,2s foto_autoral",
+      "ia": "SIM",
+      "youtube": {
+        "madeForKids": false,
+        "title_sugerido": "Como acompanhar os pais sem ligar 3 vezes por dia | Sempre Cuida 360"
+      },
+      "anti_duplicacao_30d": "OK YT/TT/FB; IG BLOQUEADO",
+      "assets": [
+        {
+          "kind": "video",
+          "role": "reel_short",
+          "expected_filename": "video-03-familia-sem-sufocar-final-v4.mp4",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-07/video-03-familia-sem-sufocar-final-v4.mp4",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-07\\video-03-familia-sem-sufocar-final-v4.mp4",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "Decisão pendente: selo PROTÓTIPO na Cena 06 (opcional)."
+    },
+    {
+      "slot": "08",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "GOOGLE_BUSINESS_PROFILE_PHOTO"
+      ],
+      "channels_criativo_instagram": [],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "gmb"
+        ]
+      },
+      "instagram": "none",
+      "status": "qa_ok_aguardando_aprovacao",
+      "title": "Retrato limpo de Erondino Costa (GBP foto)",
+      "pilar": "Presença visual local",
+      "formato": "Foto galeria GBP 1080x1080 PNG foto_autoral (SEM texto/CTA/logo)",
+      "ia": "SIM_nota",
+      "anti_duplicacao_30d": "OK GBP",
+      "assets": [
+        {
+          "kind": "image",
+          "role": "gbp_photo",
+          "expected_filename": "SC360-2026-12-30-GBP-SLOT08-ERONDINO-LIMPA.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-08/SC360-2026-12-30-GBP-SLOT08-ERONDINO-LIMPA.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-08\\SC360-2026-12-30-GBP-SLOT08-ERONDINO-LIMPA.png",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "Arquivo limpo, sem texto/CTA/logo. Fidelidade biométrica OK."
+    },
+    {
+      "slot": "09",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "FACEBOOK",
+        "PINTEREST"
+      ],
+      "channels_criativo_instagram": [],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "facebook",
+          "pinterest"
+        ]
+      },
+      "instagram": "BLOQUEADO_30D_conflito_DhL7X2pG1xt_2026-12-20",
+      "status": "pronto_fb_pin_aguardando_aprovacao",
+      "title": "Autonomia não é fazer tudo sozinho (post-3.2)",
+      "pilar": "Família & Reciprocidade (2)",
+      "formato": "Post estático 1080x1350 tipografico_puro",
+      "ia": "NAO",
+      "anti_duplicacao_30d": "OK FB/PIN; IG BLOQUEADO",
+      "assets": [
+        {
+          "kind": "image",
+          "role": "post",
+          "expected_filename": "post-3.2-autonomia-nao-e-fazer-tudo-sozinho.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-09/post-3.2-autonomia-nao-e-fazer-tudo-sozinho.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-09\\post-3.2-autonomia-nao-e-fazer-tudo-sozinho.png",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "Cross-post FB+PIN OK. IG bloqueado."
+    },
+    {
+      "slot": "10",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "FACEBOOK"
+      ],
+      "channels_criativo_instagram": [
+        "IG_CAROUSEL"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "facebook"
+        ]
+      },
+      "instagram": "criativo_exclusive",
+      "status": "pronto_no_estudio_aguardando_aprovacao",
+      "title": "3 erros ao lembrar alguém do remédio (com paciência)",
+      "pilar": "Medicamentos (1)",
+      "formato": "Carrossel 7 slides 1080x1350 diagrama_infografico",
+      "ia": "NAO",
+      "anti_duplicacao_30d": "OK FB/IG",
+      "assets": [
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-1.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-10/slide-1.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-10\\slide-1.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-2.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-10/slide-2.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-10\\slide-2.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-3.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-10/slide-3.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-10\\slide-3.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-4.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-10/slide-4.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-10\\slide-4.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-5.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-10/slide-5.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-10\\slide-5.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-6.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-10/slide-6.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-10\\slide-6.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-7-v2-lovable.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-10/slide-7-v2-lovable.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2026-12-29_a_2027-01-03_Semana-02\\slot-10\\slide-7-v2-lovable.png",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "IG carrossel via Criativo/Meta direto. FB carrossel via Metricool."
+    },
+    {
+      "slot": "H1",
+      "date": "2027-01-04",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [],
+      "channels_criativo_instagram": [
+        "IG_REEL"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "nao_aplica_instagram_exclusivo_criativo",
+        "networks": []
+      },
+      "instagram": "criativo_exclusive",
+      "status": "pronto_no_estudio_aguardando_aprovacao",
+      "title": "Série Reciprocidade — História 1: O Termômetro na Madrugada",
+      "pilar": "Série Reciprocidade (História 1)",
+      "formato": "Vídeo curto 9:16 50,8s foto_autoral",
+      "ia": "SIM",
+      "anti_duplicacao_30d": "OK IG",
+      "assets": [
+        {
+          "kind": "video",
+          "role": "reel",
+          "expected_filename": "historia-01-termometro-na-madrugada.mp4",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-H1/historia-01-termometro-na-madrugada.mp4",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-H1\\historia-01-termometro-na-madrugada.mp4",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "Meta direto (0 slots Metricool). IG exclusivo Criativo."
+    },
+    {
+      "slot": "11",
+      "date": "2027-01-05",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "FACEBOOK",
+        "PINTEREST"
+      ],
+      "channels_criativo_instagram": [
+        "IG_POST"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url_and_ia_flag",
+        "networks": [
+          "facebook",
+          "pinterest"
+        ]
+      },
+      "instagram": "criativo_exclusive",
+      "status": "pronto_no_estudio_aguardando_aprovacao",
+      "title": "Série Reciprocidade — História 2: A Chave de Casa na Porta",
+      "pilar": "Série Reciprocidade (História 2)",
+      "formato": "Post estático 1080x1350 produto_still",
+      "ia": "VERIFICAR",
+      "anti_duplicacao_30d": "OK FB/PIN/IG",
+      "assets": [
+        {
+          "kind": "image",
+          "role": "post",
+          "expected_filename": "historia-02-chave-na-porta.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-11/historia-02-chave-na-porta.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-11\\historia-02-chave-na-porta.png",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "Flag IA VERIFICAR. IG via Criativo."
+    },
+    {
+      "slot": "12",
+      "date": "2027-01-05",
+      "time": "16:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "YOUTUBE_SHORT",
+        "TIKTOK",
+        "FACEBOOK_REEL"
+      ],
+      "channels_criativo_instagram": [
+        "IG_REEL"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "youtube",
+          "tiktok",
+          "facebook"
+        ]
+      },
+      "instagram": "criativo_exclusive",
+      "status": "qa_ok_aguardando_aprovacao",
+      "title": "Conversa boa em família (diálogo de igual para igual) — Vídeo 04 v2",
+      "pilar": "Família por perto (2)",
+      "formato": "Vídeo curto 9:16 35s foto_autoral",
+      "ia": "SIM",
+      "youtube": {
+        "madeForKids": false,
+        "title_sugerido": "Conversa boa em família: diálogo de igual para igual | Sempre Cuida 360"
+      },
+      "anti_duplicacao_30d": "OK YT/TT/FB/IG",
+      "assets": [
+        {
+          "kind": "video",
+          "role": "reel_short",
+          "expected_filename": "video-04-conversa-boa-familia-final-v2.mp4",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-12/video-04-conversa-boa-familia-final-v2.mp4",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-12\\video-04-conversa-boa-familia-final-v2.mp4",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "Decisão pendente: selo PROTÓTIPO Cena 06 (opcional). IG via Criativo."
+    },
+    {
+      "slot": "13",
+      "date": "2027-01-06",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "GOOGLE_BUSINESS_PROFILE_PUBLICATION"
+      ],
+      "channels_criativo_instagram": [],
+      "metricool": {
+        "id": null,
+        "status": "pending_text_confirmation",
+        "networks": [
+          "gmb"
+        ]
+      },
+      "instagram": "none",
+      "status": "copy_aprovada_aguardando_texto_final",
+      "title": "O que significa uma IA que ajuda sem substituir o cuidado humano",
+      "pilar": "IA com acolhimento humano (3)",
+      "formato": "Texto institucional tipografico_puro (<=1500 chars)",
+      "ia": "NAO",
+      "anti_duplicacao_30d": "OK GBP",
+      "assets": [],
+      "copy_ref": "copy-ciclo-slots-12-a-20-2026-12-24.md (§2) — 1.123/1.500 chars (texto não acessível neste ambiente; colar antes de agendar)",
+      "notes": "Sem mídia. Precisa do texto final colado."
+    },
+    {
+      "slot": "14",
+      "date": "2027-01-07",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "FACEBOOK",
+        "PINTEREST"
+      ],
+      "channels_criativo_instagram": [
+        "IG_CAROUSEL"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url_and_ia_flag",
+        "networks": [
+          "facebook",
+          "pinterest"
+        ]
+      },
+      "instagram": "criativo_exclusive",
+      "status": "pronto_no_estudio_aguardando_aprovacao",
+      "title": "Série Reciprocidade — História 3: O Tempo que Não Volta em Embrulho",
+      "pilar": "Série Reciprocidade / Pilar 3",
+      "formato": "Carrossel 6 slides 1080x1350 mockup_cenario + foto_autoral",
+      "ia": "VERIFICAR",
+      "anti_duplicacao_30d": "OK FB/PIN/IG",
+      "assets": [
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-1.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-14/slide-1.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-14\\slide-1.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-2.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-14/slide-2.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-14\\slide-2.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-3.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-14/slide-3.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-14\\slide-3.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-4.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-14/slide-4.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-14\\slide-4.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-5.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-14/slide-5.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-14\\slide-5.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-6.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-14/slide-6.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-14\\slide-6.png",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "Flag IA VERIFICAR. IG carrossel via Criativo."
+    },
+    {
+      "slot": "15",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "FACEBOOK"
+      ],
+      "channels_criativo_instagram": [
+        "IG_POST"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "facebook"
+        ]
+      },
+      "instagram": "criativo_exclusive",
+      "status": "pronto_no_estudio_aguardando_aprovacao",
+      "title": "Ligar 3x/dia não é controle, é carinho com preocupação (POST-08)",
+      "pilar": "Família por perto (2)",
+      "formato": "Post estático 1080x1350 tipografico_puro",
+      "ia": "NAO",
+      "anti_duplicacao_30d": "OK FB/IG",
+      "assets": [
+        {
+          "kind": "image",
+          "role": "post",
+          "expected_filename": "SC360-2026-12-18-POST-08.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-15/SC360-2026-12-18-POST-08.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-04_a_10_Semana-03\\slot-15\\SC360-2026-12-18-POST-08.png",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "IG via Criativo."
+    },
+    {
+      "slot": "16",
+      "date": "2027-01-12",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "FACEBOOK",
+        "PINTEREST"
+      ],
+      "channels_criativo_instagram": [
+        "IG_CAROUSEL"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "facebook",
+          "pinterest"
+        ]
+      },
+      "instagram": "criativo_exclusive",
+      "status": "pronto_no_estudio_aguardando_aprovacao",
+      "title": "3 cuidados simples no celular contra golpes, sem alarmismo (CAR-01)",
+      "pilar": "Segurança 60+ & LGPD",
+      "formato": "Carrossel 6 slides 1080x1350 diagrama_infografico",
+      "ia": "NAO",
+      "anti_duplicacao_30d": "OK FB/PIN/IG",
+      "assets": [
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-01.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-16/slide-01.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-12_a_19_Semana-04\\slot-16\\slide-01.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-02.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-16/slide-02.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-12_a_19_Semana-04\\slot-16\\slide-02.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-03.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-16/slide-03.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-12_a_19_Semana-04\\slot-16\\slide-03.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-04.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-16/slide-04.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-12_a_19_Semana-04\\slot-16\\slide-04.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-05.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-16/slide-05.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-12_a_19_Semana-04\\slot-16\\slide-05.png",
+          "exists_in_repo": false
+        },
+        {
+          "kind": "image",
+          "role": "carousel_slide",
+          "expected_filename": "slide-06.png",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-16/slide-06.png",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-12_a_19_Semana-04\\slot-16\\slide-06.png",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "IG carrossel via Criativo."
+    },
+    {
+      "slot": "17",
+      "date": "2027-01-12",
+      "time": "16:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "YOUTUBE_SHORT",
+        "TIKTOK",
+        "FACEBOOK_REEL"
+      ],
+      "channels_criativo_instagram": [],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "youtube",
+          "tiktok",
+          "facebook"
+        ]
+      },
+      "instagram": "BLOQUEADO_30D_duplicado_DgvaTnZNJd3_2026-12-09",
+      "status": "qa_ok_aguardando_aprovacao",
+      "title": "5 atitudes matinais (Vídeo 01 v2)",
+      "pilar": "Medicamentos (1)",
+      "formato": "Vídeo curto 9:16 40,9s mockup_cenario",
+      "ia": "SIM",
+      "youtube": {
+        "madeForKids": false,
+        "title_sugerido": "5 atitudes matinais para não esquecer o remédio | Sempre Cuida 360"
+      },
+      "anti_duplicacao_30d": "OK YT/TT/FB; IG BLOQUEADO",
+      "assets": [
+        {
+          "kind": "video",
+          "role": "reel_short",
+          "expected_filename": "video-01-5-atitudes-matinais-final-v2.mp4",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-17/video-01-5-atitudes-matinais-final-v2.mp4",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-12_a_19_Semana-04\\slot-17\\video-01-5-atitudes-matinais-final-v2.mp4",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "IG bloqueado (duplicado 09/12). Cena 06 com selo PROTÓTIPO."
+    },
+    {
+      "slot": "18",
+      "date": "2027-01-13",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "GOOGLE_BUSINESS_PROFILE_PUBLICATION"
+      ],
+      "channels_criativo_instagram": [],
+      "metricool": {
+        "id": null,
+        "status": "pending_text_and_privacy_qa",
+        "networks": [
+          "gmb"
+        ]
+      },
+      "instagram": "none",
+      "status": "qa_privacidade_pendente",
+      "title": "Como pensamos consentimento familiar e privacidade no Sempre Cuida 360",
+      "pilar": "Segurança & Privacidade",
+      "formato": "Texto institucional tipografico_puro (<=1500 chars)",
+      "ia": "NAO",
+      "anti_duplicacao_30d": "OK GBP",
+      "assets": [],
+      "copy_ref": "copy-ciclo-slots-12-a-20-2026-12-24.md (§6) — 1.202/1.500 chars (texto não acessível neste ambiente)",
+      "notes": "BLOQUEIO QA: validar fluxo real de consentimento revogável antes de publicar. Só agendar após confirmação explícita do fundador."
+    },
+    {
+      "slot": "19",
+      "date": "2027-01-14",
+      "time": "18:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "TIKTOK",
+        "YOUTUBE_SHORT",
+        "FACEBOOK_REEL"
+      ],
+      "channels_criativo_instagram": [
+        "IG_REEL"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "pending_media_url",
+        "networks": [
+          "tiktok",
+          "youtube",
+          "facebook"
+        ]
+      },
+      "instagram": "criativo_exclusive",
+      "status": "qa_ok_aguardando_aprovacao",
+      "title": "30 segundos para cadastrar 4 remédios (selo PROTÓTIPO) — Vídeo 19 v2",
+      "pilar": "Medicamentos (1) Protótipo",
+      "formato": "Vídeo curto 9:16 32s mockup_cenario",
+      "ia": "SIM_UI",
+      "youtube": {
+        "madeForKids": false,
+        "title_sugerido": "Como cadastrar 4 remédios em 30 segundos (protótipo) | Sempre Cuida 360"
+      },
+      "anti_duplicacao_30d": "OK TT/YT/FB/IG",
+      "assets": [
+        {
+          "kind": "video",
+          "role": "reel_short_primary",
+          "expected_filename": "final-com-locucao-v2.mp4",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-19/final-com-locucao-v2.mp4",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-12_a_19_Semana-04\\slot-19\\final-com-locucao-v2.mp4",
+          "exists_in_repo": false,
+          "note": "versão principal (locução). Alternativa: final-mudo-legendas-v2.mp4"
+        },
+        {
+          "kind": "video",
+          "role": "reel_short_alt",
+          "expected_filename": "final-mudo-legendas-v2.mp4",
+          "public_url": "https://semprecuida360.github.io/entregaveis-publicos/entregaveis/calendario-2026-12-29-a-2027-01-19/slots/slot-19/final-mudo-legendas-v2.mp4",
+          "source_local_windows": "E:\\SEMPRE CUIDA 360\\SEMPRE CUIDA 360 ENTREGAVEIS-SC360\\2027-01-12_a_19_Semana-04\\slot-19\\final-mudo-legendas-v2.mp4",
+          "exists_in_repo": false
+        }
+      ],
+      "notes": "IG via Criativo. Escolher versão (locução ou mudo/legendas) antes de agendar."
+    },
+    {
+      "slot": "20",
+      "date": "2027-01-19",
+      "time": "10:00",
+      "tz": "America/Sao_Paulo",
+      "channels_metricool": [
+        "FACEBOOK",
+        "PINTEREST"
+      ],
+      "channels_criativo_instagram": [
+        "IG_POST"
+      ],
+      "metricool": {
+        "id": null,
+        "status": "pending_production_real_data",
+        "networks": [
+          "facebook",
+          "pinterest"
+        ]
+      },
+      "instagram": "criativo_exclusive",
+      "status": "producao_pendente",
+      "title": "O que aprendemos ouvindo quem tem 60+ (última chamada)",
+      "pilar": "Encerramento / Pesquisa",
+      "formato": "Post estático 1080x1350 foto_autoral/diagrama",
+      "ia": "A_DEFINIR",
+      "anti_duplicacao_30d": "OK FB/PIN/IG",
+      "assets": [],
+      "notes": "BLOQUEADO: produzir somente após dados reais da pesquisa. Proibido placeholders. IG via Criativo."
+    }
+  ],
+  "generated_at": "2026-12-26",
+  "source": "calendario-postagens-sc360-2026-12-24-a-2027-01-19.pdf + decisão do fundador 2026-12-26"
+}

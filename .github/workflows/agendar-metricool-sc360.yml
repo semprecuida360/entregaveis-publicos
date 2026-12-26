@@ -1,0 +1,98 @@
+name: Agendar Metricool (SC360) — sem Instagram
+
+# SEGURANÇA / GOVERNANÇA:
+# - NUNCA agenda/publica Instagram (exclusivo do agente do Criativo / Meta direto).
+# - Só roda por dispatch manual (workflow_dispatch) = exige ação humana explícita.
+# - Por padrão em dry_run=true (não agenda). Para agendar de verdade: dry_run=false.
+# - Requer secrets: METRICOOL_TOKEN e METRICOOL_USER_ID (e opcionalmente METRICOOL_BLOG_ID).
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = apenas simular (não agenda). false = agendar de verdade."
+        required: true
+        default: "true"
+        type: choice
+        options: ["true", "false"]
+      slots:
+        description: "Slots a agendar (ex.: 06,07,08 ou ALL_PENDENTES). Respeita apenas os aprovados no manifest."
+        required: true
+        default: "ALL_PENDENTES"
+      confirm_no_instagram:
+        description: "Confirma que NENHUM post Instagram será enviado ao Metricool (obrigatório)."
+        required: true
+        default: "NAO"
+        type: choice
+        options: ["NAO", "SIM_CONFIRMO_SEM_INSTAGRAM"]
+
+jobs:
+  agendar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validar confirmação de governança
+        run: |
+          if [ "${{ inputs.confirm_no_instagram }}" != "SIM_CONFIRMO_SEM_INSTAGRAM" ]; then
+            echo "BLOQUEADO: confirme 'SIM_CONFIRMO_SEM_INSTAGRAM' para garantir que nenhum Instagram será agendado no Metricool." >&2
+            exit 1
+          fi
+
+      - name: Agendar via Metricool (lê manifest.json)
+        env:
+          METRICOOL_TOKEN: ${{ secrets.METRICOOL_TOKEN }}
+          METRICOOL_USER_ID: ${{ secrets.METRICOOL_USER_ID }}
+          METRICOOL_BLOG_ID: ${{ secrets.METRICOOL_BLOG_ID }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          SLOTS_INPUT: ${{ inputs.slots }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          dry = os.environ.get('DRY_RUN','true').lower() == 'true'
+          slots_input = os.environ.get('SLOTS_INPUT','ALL_PENDENTES').strip()
+          token = os.environ.get('METRICOOL_TOKEN')
+          user_id = os.environ.get('METRICOOL_USER_ID')
+          blog_id = os.environ.get('METRICOOL_BLOG_ID') or '9015873'
+          m = json.load(open('entregaveis/calendario-2026-12-29-a-2027-01-19/manifest.json', encoding='utf-8'))
+          slots = m['slots']
+          if slots_input.upper() == 'ALL_PENDENTES':
+            selected = [s for s in slots if str(s.get('metricool',{}).get('status','')).startswith('pending') and s.get('channels_metricool')]
+          else:
+            wanted = {x.strip() for x in slots_input.split(',') if x.strip()}
+            selected = [s for s in slots if s.get('slot') in wanted]
+          def networks_for(slot):
+            nets = slot.get('metricool',{}).get('networks') or []
+            safe = [n for n in nets if n.lower() != 'instagram']
+            removed = [n for n in nets if n.lower() == 'instagram']
+            return safe, removed
+          print(f"DRY_RUN={dry} blog_id={blog_id} selected={len(selected)}")
+          results = []
+          for s in selected:
+            safe, removed = networks_for(s)
+            if removed:
+              print(f"SKIP/BLOCK instagram network on slot {s['slot']}: {removed}")
+            if not safe:
+              print(f"SKIP slot {s['slot']} ({s.get('title')}) - no non-instagram networks")
+              results.append({'slot':s['slot'],'status':'skipped_no_metricool_networks'}); continue
+            assets = s.get('assets',[])
+            missing = [a['expected_filename'] for a in assets if not a.get('exists_in_repo')]
+            needs_media = any(n in ('facebook','pinterest','youtube','tiktok') for n in [x.lower() for x in safe]) and len(assets)>0
+            if needs_media and missing:
+              print(f"BLOCK slot {s['slot']} - media not yet in repo: {missing}")
+              results.append({'slot':s['slot'],'status':'blocked_missing_media_in_repo','missing':missing}); continue
+            if not dry and (not token or not user_id):
+              print('ERROR: METRICOOL_TOKEN and METRICOOL_USER_ID secrets required.', file=sys.stderr); sys.exit(2)
+            payload_note = {'slot':s['slot'],'datetime':f"{s['date']} {s['time']} {s['tz']}",'networks_metricool_only':safe,'instagram':'EXCLUDED (Criativo-only)','title':s.get('title'),'assets_public_urls':[a.get('public_url') for a in assets],'ia':s.get('ia')}
+            print('READY:', json.dumps(payload_note, ensure_ascii=False))
+            if dry:
+              results.append({'slot':s['slot'],'status':'dry_run_ready','networks':safe}); continue
+            print(f"REAL_SCHEDULING_NOT_IMPLEMENTED for slot {s['slot']}: refusing to guess Metricool payload. Use prepared payload with confirmed schema.", file=sys.stderr)
+            results.append({'slot':s['slot'],'status':'blocked_missing_confirmed_metricool_payload_schema','networks':safe})
+          print('SUMMARY=' + json.dumps(results, ensure_ascii=False))
+          blocked = [r for r in results if str(r.get('status','')).startswith('blocked')]
+          if not dry and blocked: sys.exit(3)
+          PY
